@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/AnshShrivastava69/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AnshShrivastava69/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/AnshShrivastava69/Leetcode/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/AnshShrivastava69/Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnshShrivastava69/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/AnshShrivastava69/Leetcode/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnshShrivastava69/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -34,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AnshShrivastava69/Leetcode/tree/master/0011-container-with-most-water) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/AnshShrivastava69/Leetcode/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
